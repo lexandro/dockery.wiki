@@ -1,7 +1,7 @@
 Welcome to the dockery wiki!
 
 # Development ideas
-You could find the release notes on [this wiki page!](Development-ideas)
+You could find the long term ideas on [this wiki page!](Development-ideas)
 
 # Release notes
 
