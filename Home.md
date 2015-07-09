@@ -5,6 +5,15 @@ You could find the long term ideas on [this wiki page!](Development-ideas)
 
 # Release notes
 
+0.2.8
+- Add: image search/pull (from the public repo)
+- Add: copyright when released or published (xterm.js, json-formatter)
+- Add: version info
+- Add: remove button/entry to images list
+- Add: clear finished tasks
+- Fix: clicking on image in container list causes error (need to load all images into the rootscope)
+- Fix: scrolling in window not enabled as chrome app
+
 0.2.7
 - Add: list active containers related to the image in image details
 - Fix: add http/https prefix selector to host URL
