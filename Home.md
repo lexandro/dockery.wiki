@@ -5,6 +5,14 @@ You could find the long term ideas on [this wiki page!](Development-ideas)
 
 # Release notes
 
+0.2.9
+- Add: link containers in Create
+- Add: show links in container details
+- Add: release notes to about/first run of new version
+- Fix: Create container on/off switch changed from radio to checkbox
+- Fix: CSS/colspan on Repository view
+- Fix: Xterm.js css wasn't imported
+
 0.2.8
 - Add: image search/pull (from the public repo)
 - Add: copyright when released or published (xterm.js, json-formatter)
