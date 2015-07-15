@@ -8,7 +8,7 @@ You could find the long term ideas on [this wiki page!](Development-ideas)
 0.2.9
 - Add: link containers in Create
 - Add: show links in container details
-- Add: release notes to about/first run of new version
+- Add: release notes to about
 - Fix: Create container on/off switch changed from radio to checkbox
 - Fix: CSS/colspan on Repository view
 - Fix: Xterm.js css wasn't imported
