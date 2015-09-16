@@ -5,6 +5,17 @@ You could find the long term ideas on [this wiki page!](Development-ideas)
 
 # Release notes
 
+0.3.0
+- Add: add search for container diff
+- Add: commit container as image (initial version, with basic validations)
+- Add: Extend saved configuration scope with extra data. Version, etc...
+- Add: announce the chrome app change from packaged to hosted
+- Add: release notes to about/first run of new version
+- Add: Add bootstrapping page to the app during the startup
+- Add: login into the docker hub and/or insecure private repo(s)
+- Add: info about cors config pre/post 1.18
+- Fix: removed $promise and $removed properties from the pure json view in containerDetails
+
 0.2.9
 - Add: link containers in Create
 - Add: show links in container details
